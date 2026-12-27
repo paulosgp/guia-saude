@@ -95,10 +95,7 @@ mandaria todo mundo à caixa de um setor só, e quebraria na virada do ano.
 | SIGSS | Toda a equipe | `c3102prd.cloudmv.com.br` |
 | Guia Clínico APS | Enfermeiros e médicos | `guiaclinicoaps.github.io` |
 | RH Saúde | Todos os servidores da Saúde | `rh.saudesaomateusdosul.com.br` |
-| Notificação Compulsória | Quem notifica e a Vigilância Epidemiológica | `notifica.saudesaomateusdosul.com.br` |
-| Diário de Bordo | Quem dirige os carros das unidades e o setor de transportes | `bordo.saudesaomateusdosul.com.br` |
 | Avalia Saúde | Coordenação e Ouvidoria | `avalia.saudesaomateusdosul.com.br/painel` |
-| Almoxarifado | O almoxarifado e os setores da Saúde | `almoxarifado.saudesaomateusdosul.com.br` |
 | Assinatura Digital | Quem assina documento | `saomateusdosul.oxy.elotech.com.br` |
 | Processo Digital | Coordenação e chefias | `saomateusdosul.oxy.elotech.com.br` |
 
@@ -473,3 +470,14 @@ coordenação antes de usar."), porque nenhum foi divulgado à rede (o lançamen
 - A cópia desta página dentro do app do Guia (`Guia Saude App/src/publico/index.html`) foi refeita em 22/11/2026 com estes quatro
   cartões (e o do Organograma), os logos em `public/` de lá e em `src/lib/sistemas.ts`.
 - Tirar o selo de um deles, quando for liberado: tirar a classe `construcao` e o `<span class="selo">`, e a frase do fim da descrição.
+
+## Saíram da página: Encaminha, Notificação Compulsória, Diário de Bordo e Almoxarifado (27/12/2026)
+
+Pedido do Paulo: vários sistemas não serão lançados tão cedo, por falta de dinheiro para mantê-los, e a página pública deve
+mostrar menos. Saíram os quatro cartões e a menção ao Encaminha na descrição da página. **Vale esta seção onde as antigas, acima,
+disserem que esses cartões estão aqui.** Ficaram, com o selo "Em construção", o RH Saúde, o Avalia Saúde e o Organograma.
+
+- Só o cartão saiu: os sistemas e os endereços deles não foram mexidos.
+- Os ícones (`logo-encaminha.svg`, `logo-notificacao.svg`, `logo-diario.svg`, `logo-almoxarifado.svg`) ficaram no repositório, sem uso, para o dia em que
+  um cartão voltar. Os da Notificação e do Diário são os antigos, de letras: ao voltar, copie o atual de `Guia Saude App/public/`.
+- **A cópia desta página dentro do app do Guia (`Guia Saude App/src/publico/index.html`) ainda tem os quatro cartões**: falta refazer.
